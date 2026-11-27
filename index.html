@@ -1,0 +1,282 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet"/>
+
+    <title>Vinic Store</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+
+  <body id="home">
+    <header>
+      <div class="bungkus">
+        <nav class="navbar">
+          <!-- logo -->
+          <a href="#home" class="logo">Vinic <span>Store</span></a>
+
+          <!-- menu navbar -->
+          <ul class="nav-link">
+            <li><a href="#daftar-harga">Daftar Harga</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#testimoni">Testimoni</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+          </ul>
+
+          <!-- keranjang -->
+          <div class="cart">
+            <img src="images/cart.png" alt="img-keranjang"/>
+            <button class="keranjang btn-keranjang" id="openCart">
+              Keranjang<span class="pin" id="count">0</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- judul -->
+      <section id="home" class="judul">
+        <div class="bungkus">
+          <img src="images/judul.jpg" alt="vinicstore" class="img-judul"/>
+          <p><a class="btn" href="#daftar-harga">Lihat daftar harga</a></p>
+
+          <!-- announcement -->
+          <div class="pills">
+            <p class="pill">
+              <img src="images/check.png" alt="img-centang"/>Proses cepat
+            </p>
+            <p class="pill">
+              <img src="images/check.png" alt="img-centang" class="img-ceklis"/>Tanpa password
+            </p>
+            <p class="pill">
+              <img src="images/check.png" alt="img-centang" class="img-ceklis"/>Admin responsif
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- daftar harga -->
+      <section id="daftar-harga" class="daftar-harga">
+        <div class="bungkus">
+          <h3 class="hatiga">DAFTAR HARGA</h3>
+          <h2 class="hadua">Pilih jumlah Robux yang kamu mau</h2>
+          <div class="gridp" id="produk"></div>
+        </div>
+      </section>
+
+      <!-- tentang -->
+      <section id="tentang" class="tentang">
+        <div class="bungkus">
+          <h3 class="hatiga">TENTANG</h3>
+          <h2 class="hadua">Kenapa harus beli di Vinic Store?</h2>
+          <p class="keterangan" style="max-width: 630px; font-size: 107%">
+            Vinic Store dibuat oleh pemain untuk pemain. Kami ingin top up Robux
+            terasa jauh lebih mudah, harga ditulis dengan jelas, proses
+            transparan, dan kamu bisa tanya admin kapan saja jika ada kendala.
+            Kami tidak pernah meminta password akun Roblox kamu.
+          </p>
+
+          <!-- announcement -->
+          <div class="stats">
+            <div class="stat">
+              <p class="num"><b>999+</b></p>
+              <p class="gimana">Pesanan selesai</p>
+            </div>
+            <div class="stat">
+              <p class="num"><b>±10 menit</b></p>
+              <p class="gimana">Rata-rata proses</p>
+            </div>
+            <div class="stat">
+              <p class="num"><b>08.00–23.00</b></p>
+              <p class="gimana">Jam layanan (WIB)</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cara Order -->
+      <section class="cara-order">
+        <div class="bungkus">
+          <h3 class="hatiga">CARA ORDER</h3>
+          <h2 class="hadua">Gimana sih cara order Robux di Vinic Store?</h2>
+
+          <!-- stepnya -->
+          <div class="steps">
+            <div class="step">
+              <div class="num">1</div>
+              <h3 class="gimana">Pilih Robux</h3>
+              <p class="keterangan">Tambahkan Robux ke keranjang.</p>
+            </div>
+            <div class="step">
+              <div class="num">2</div>
+              <h3 class="gimana">Isi username</h3>
+              <p class="keterangan">Cukup username Roblox, tanpa password.</p>
+            </div>
+            <div class="step">
+              <div class="num">3</div>
+              <h3 class="gimana">Bayar & konfirmasi</h3>
+              <p class="keterangan">Pesanan dilanjutkan lewat WhatsApp admin.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- faq -->
+      <section id="faq" class="faq">
+        <div class="bungkus">
+          <h3 class="hatiga">FAQ</h3>
+          <h2 class="hadua">Yang sering ditanyakan pembeli lain</h2>
+
+          <!-- detailnya -->
+          <details open>
+            <summary>Apakah saya perlu memberi password?</summary>
+            <p>
+              Tidak. Admin Vinic Store tidak pernah meminta password, kode OTP,
+              atau kode verifikasi akunmu. Abaikan siapa pun yang meminta itu.
+            </p>
+          </details>
+          <details>
+            <summary>Berapa lama prosesnya?</summary>
+            <p>
+              Biasanya sekitar 10 menit setelah pembayaran terkonfirmasi pada
+              jam layanan. Jika antrian ramai mungkin bisa lebih lama.
+            </p>
+          </details>
+          <details>
+            <summary>Pembayaran bisa pakai apa saja?</summary>
+            <p>
+              QRIS, e-wallet, dan transfer bank. Detailnya dikirim admin saat
+              konfirmasi pesanan.
+            </p>
+          </details>
+          <details>
+            <summary>Robux belum masuk, harus bagaimana?</summary>
+            <p>
+              Robux dapat berstatus pending beberapa waktu sesuai aturan Roblox.
+              Kalau sudah lewat dari estimasi, hubungi admin dengan bukti
+              pembayaran.
+            </p>
+          </details>
+          <details class="last">
+            <summary>Apakah Vinic Store resmi dari Roblox?</summary>
+            <p>
+              Bukan. Vinic Store adalah toko independen dan tidak berafiliasi
+              dengan Roblox Corporation.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <!-- testimoni -->
+      <section id="testimoni" class="testimoni">
+        <div class="bungkus">
+          <h3 class="hatiga">Testimoni</h3>
+          <h2 class="hadua">Ulasan para pembeli</h2>
+          <p class="keterangan">
+            Mulai dari abang-abang, kakak-kakak, bocil-bocil, sampai Youtuber,
+            dan Star Creator pernah beli di Vinic Store loh.
+          </p>
+          <div class="grid" id="testimn"></div>
+        </div>
+      </section>
+
+      <!-- kontak -->
+      <section id="kontak" class="kontak">
+        <div class="bungkus">
+          <h3 class="hatiga">Kontak</h3>
+          <h2 class="hadua">Hubungi kami</h2>
+
+          <div class="kontaklist">
+            <a class="kontak-item" href="https://wa.me/6281234567890">
+              <img src="images/whatsapp.png" alt="whatsapp" />
+              <div class="kontak-info">
+                <b>Whatsapp</b><small>+6281234567890</small>
+              </div>
+            </a>
+
+            <a class="kontak-item" href="https://www.instagram.com/a.vinicc">
+              <img src="images/instagram.png" alt="instagram" />
+              <div class="kontak-info">
+                <b>Instagram</b><small>a.vinicc</small>
+              </div>
+            </a>
+
+            <a class="kontak-item" href="mailto:vinicstore@gmail.com">
+              <img src="images/mail.png" alt="mail" />
+              <div class="kontak-info">
+                <b>Email</b><small>vinicstore@gmail.com</small>
+              </div>
+            </a>
+
+            <div class="kontak-item">
+              <img src="images/clock.png" alt="jam" />
+              <div class="kontak-info">
+                <b>Jam Layanan</b><small>Setiap hari, pukul 08:00 - 23:00 WIB</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- footer -->
+    <footer>
+      <div class="bungkus">
+        <div class="foot">
+          <div class="foot-text">
+            <p class="logo-foot">Vinic <span>Store</span></p>
+            <small>Beli Robux, ya disini.</small>
+            <small>© 2026 Vinic Store.</small>
+          </div>
+
+          <ul class="foot-link">
+            <li><a href="#daftar-harga">Daftar Harga</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#home">Kembali Ke atas</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- panel keranjang -->
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="laci" id="laci">
+        <div class="laci-header">
+            <h3>Keranjang</h3>
+            <button class="tutup" id="closeCart">Tutup</button>
+        </div>
+
+        <div class="items" id="items"></div>
+
+        <div class="total">
+            <span>Total Robux</span>
+            <span id="totalRobux">0 Robux</span>
+        </div>
+        <div class="total">
+            <span>Total Harga</span>
+            <span id="total">Rp 0</span>
+        </div>
+        <div class="kolom-unm">
+            <label for="uname">Username Roblox</label>
+            <input id="uname" placeholder="contoh: UdinGanteng">
+        </div>
+        <button class="btn" id="checkout">
+            Pesan lewat WhatsApp
+        </button>
+    </aside>
+
+    <!-- notifikasi -->
+    <div class="toast" id="toast"></div>
+
+    <!-- script -->
+    <script src="script.js"></script>
+  </body>
+</html>
